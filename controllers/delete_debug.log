@@ -1,0 +1,45 @@
+2025-03-27 05:06:44 - Query: DELETE FROM saran WHERE id = 22
+2025-03-27 05:07:55 - Query: DELETE FROM saran WHERE id = 22
+Error: Error: Cannot delete or update a parent row: a foreign key constraint fails (`saran_db`.`upvote_log`, CONSTRAINT `upvote_log_ibfk_2` FOREIGN KEY (`saran_id`) REFERENCES `saran` (`id`))
+2025-03-27 05:08:01 - Query: DELETE FROM saran WHERE id = 22
+Error: Error: Cannot delete or update a parent row: a foreign key constraint fails (`saran_db`.`upvote_log`, CONSTRAINT `upvote_log_ibfk_2` FOREIGN KEY (`saran_id`) REFERENCES `saran` (`id`))
+[2025-03-27 05:19:27] Memulai proses penghapusan
+Mencoba menghapus ID: 21
+Data ditemukan - ID: 21, Upvote: 1
+Gagal menghapus: Cannot delete or update a parent row: a foreign key constraint fails (`saran_db`.`upvote_log`, CONSTRAINT `upvote_log_ibfk_2` FOREIGN KEY (`saran_id`) REFERENCES `saran` (`id`))
+Verifikasi: 1 data tersisa
+[2025-03-27 05:19:33] Memulai proses penghapusan
+Mencoba menghapus ID: 22
+Data ditemukan - ID: 22, Upvote: 1
+Gagal menghapus: Cannot delete or update a parent row: a foreign key constraint fails (`saran_db`.`upvote_log`, CONSTRAINT `upvote_log_ibfk_2` FOREIGN KEY (`saran_id`) REFERENCES `saran` (`id`))
+Verifikasi: 1 data tersisa
+[2025-03-27 05:19:37] Memulai proses penghapusan
+Mencoba menghapus ID: 22
+Data ditemukan - ID: 22, Upvote: 1
+Gagal menghapus: Cannot delete or update a parent row: a foreign key constraint fails (`saran_db`.`upvote_log`, CONSTRAINT `upvote_log_ibfk_2` FOREIGN KEY (`saran_id`) REFERENCES `saran` (`id`))
+Verifikasi: 1 data tersisa
+[2025-03-27 05:23:02] Memulai proses penghapusan
+Mencoba menghapus ID: 22
+Data ditemukan - ID: 22, Upvote: 1
+Berhasil menghapus data ID: 22
+Verifikasi: 0 data tersisa
+[2025-03-27 05:23:08] Memulai proses penghapusan
+Mencoba menghapus ID: 21
+Data ditemukan - ID: 21, Upvote: 1
+Berhasil menghapus data ID: 21
+Verifikasi: 0 data tersisa
+[2025-03-27 05:34:26] Memulai proses penghapusan
+Mencoba menghapus ID: 23
+Data ditemukan - ID: 23, Upvote: 1
+Berhasil menghapus data ID: 23
+Verifikasi: 0 data tersisa
+[2025-04-15 06:31:49] Memulai proses penghapusan
+Mencoba menghapus ID: 17
+Data ditemukan - ID: 17, Upvote: 6
+Berhasil menghapus data ID: 17
+Verifikasi: 0 data tersisa
+[2025-04-16 01:16:43] Memulai proses penghapusan
+Mencoba menghapus ID: 24
+Data ditemukan - ID: 24, Upvote: 1
+Berhasil menghapus data ID: 24
+Verifikasi: 0 data tersisa
